@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--
+  HOW TO EDIT THIS PAGE (no coding experience needed)
+
+  1. Make a copy of this file first, as a backup.
+  2. Open it in a plain text editor:
+       Windows: Notepad
+       Mac: TextEdit (first: Settings > Open and Save >
+            check "Display HTML files as HTML code")
+  3. Change the words BETWEEN the tags. In <h2>Services</h2>,
+     edit "Services" and leave <h2> and </h2> alone.
+  4. Replace everything in [square brackets], brackets included.
+  5. Save, then double-click the file to preview it in a browser.
+
+  Search for "EDIT" to jump from section to section.
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- EDIT: the summary search engines may show -->
+<meta name="description" content="[Your Name] is an editorial consultant and writer covering health care and public policy.">
+<!-- EDIT: the name shown on the browser tab -->
+<title>[Your Name] | Editorial consultant and writer</title>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+  /* EDIT COLORS HERE. Each code after # is a color.
+     Search "color picker" online to find new codes. */
+  :root {
+    color-scheme: light;
+    --background: #ffffff;
+    --text:       #17233b;   /* main text */
+    --accent:     #1f4fd1;   /* links and button */
+    --highlight:  #e8eefc;   /* tinted sections */
+    --button-text:#ffffff;
+  }
+  /* Colors for visitors using dark mode */
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --background: #121a2b;
+      --text:       #edf0f7;
+      --accent:     #9db8ff;
+      --highlight:  #1c2840;
+      --button-text:#121a2b;
+    }
+  }
+
+  /* Layout settings. You don't need to edit anything below here. */
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--background); color: var(--text);
+         font: 1.05rem/1.65 "Public Sans", Arial, sans-serif; }
+  .wrap { max-width: 62rem; margin: 0 auto; padding: 0 1.5rem; }
+  h1, h2, h3 { font-family: Newsreader, Georgia, serif; line-height: 1.15; }
+  h1 { font-size: clamp(2.5rem, 7vw, 4.75rem); font-weight: 400; max-width: 16ch; }
+  h2 { font-size: 2rem; font-weight: 600; margin-bottom: 1.5rem; }
+  h3 { font-size: 1.4rem; font-weight: 600; margin-bottom: .25rem; }
+  p  { max-width: 65ch; }
+  a  { color: var(--accent); }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem;
+           padding-top: 1.5rem; padding-bottom: 1.5rem; border-bottom: 3px solid var(--text); }
+  header strong { font: 600 1.4rem Newsreader, Georgia, serif; }
+  nav { display: flex; flex-wrap: wrap; gap: 1.25rem; }
+  nav a { color: var(--text); text-decoration: none; }
+  section { padding-top: 4rem; padding-bottom: 4rem; }
+  .intro p { font-size: 1.25rem; margin: 1.5rem 0 2rem; }
+  .button { display: inline-block; background: var(--accent); color: var(--button-text);
+            padding: .8rem 1.4rem; text-decoration: none; font-weight: 600; }
+  .band { background: var(--highlight); }
+  .columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 2.5rem; }
+  .item { display: grid; grid-template-columns: 14rem 1fr; gap: 1rem;
+          padding: 1.5rem 0; border-top: 1px solid var(--text); }
+  blockquote { font: 1.75rem/1.35 Newsreader, Georgia, serif; max-width: 32ch; margin-bottom: 1rem; }
+  footer { padding-top: 2rem; padding-bottom: 2rem; font-size: .9rem; }
+  @media (max-width: 40rem) { .item { grid-template-columns: 1fr; } }
+</style>
+</head>
+
+<body>
+
+<!-- ========== EDIT: TOP BAR ========== -->
+<header class="wrap">
+  <strong>[Your Name]</strong>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#work">Selected work</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- ========== EDIT: OPENING HEADLINE ========== -->
+<section class="wrap intro">
+  <h1>Clear, credible stories about health care and public policy</h1>
+  <p>I’m an editorial director for city magazines. I help publications and organizations turn complex subjects into writing people want to read.</p>
+  <a class="button" href="#contact">Discuss your project</a>
+</section>
+
+<!-- ========== EDIT: SERVICES ========== -->
+<section class="band" id="services">
+  <div class="wrap">
+    <h2>Services</h2>
+    <div class="columns">
+      <div>
+        <h3>Editorial strategy</h3>
+        <p>Content planning, editorial calendars, voice guides and publication redesigns.</p>
+      </div>
+      <div>
+        <h3>Writing</h3>
+        <p>Features, profiles, reports, op-eds and thought leadership.</p>
+      </div>
+      <div>
+        <h3>Editing</h3>
+        <p>Developmental editing, line editing and coaching for writers and subject experts.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== EDIT: SELECTED WORK ==========
+     To add a project, copy everything from <div class="item">
+     through its closing </div></div> and paste it below the last one.
+     Replace the # in href="#" with the web address of your piece. -->
+<section class="wrap" id="work">
+  <h2>Selected work</h2>
+
+  <div class="item">
+    <h3><a href="#">[Project title]</a></h3>
+    <div><p>[Publication or client, year. One sentence on your role and the result.]</p></div>
+  </div>
+
+  <div class="item">
+    <h3><a href="#">[Project title]</a></h3>
+    <div><p>[Publication or client, year. One sentence on your role and the result.]</p></div>
+  </div>
+
+  <div class="item">
+    <h3><a href="#">[Project title]</a></h3>
+    <div><p>[Publication or client, year. One sentence on your role and the result.]</p></div>
+  </div>
+</section>
+
+<!-- ========== EDIT: ABOUT ========== -->
+<section class="band" id="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <p>I bring a magazine editor’s judgment to every assignment, along with significant experience in the health care and public policy industries. [Add your years of experience, notable employers, awards and education.]</p>
+  </div>
+</section>
+
+<!-- ========== EDIT: TESTIMONIAL (delete this section if you don't have one yet) ========== -->
+<section class="wrap">
+  <blockquote>“[A short quote from a client or colleague about working with you.]”</blockquote>
+  <p>[Name, title, organization]</p>
+</section>
+
+<!-- ========== EDIT: CONTACT ==========
+     Change the email address in BOTH places below. -->
+<section class="band" id="contact">
+  <div class="wrap">
+    <h2>Tell me about your project</h2>
+    <p>Send a few lines about what you need, your timeline and your budget.</p>
+    <p style="margin-top:1.5rem">
+      <a class="button" href="mailto:you@example.com">Email me</a>
+    </p>
+    <p style="margin-top:1rem">you@example.com</p>
+  </div>
+</section>
+
+</main>
+
+<!-- ========== EDIT: FOOTER ========== -->
+<footer class="wrap">
+  © 2027 [Your Name]. <a href="#">LinkedIn</a>
+</footer>
+
+</body>
+</html>
